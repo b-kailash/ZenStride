@@ -19,7 +19,8 @@
         android:layout_height="wrap_content"
         android:hint="@string/brisk_walk_duration"
         android:inputType="number"
-        android:minEms="10" />
+        android:minEms="10"
+        android:importantForAutofill="no" />
 
     <EditText
         android:id="@+id/slow_duration_input"
@@ -27,7 +28,8 @@
         android:layout_height="wrap_content"
         android:hint="@string/slow_walk_duration"
         android:inputType="number"
-        android:minEms="10" />
+        android:minEms="10"
+        android:importantForAutofill="no" />
 
     <TextView
         android:layout_width="wrap_content"
